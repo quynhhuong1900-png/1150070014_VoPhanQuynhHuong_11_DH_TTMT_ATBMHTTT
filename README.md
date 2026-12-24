@@ -69,8 +69,8 @@ ten-repository/
 Tải repository về máy:
 
 ```bash
-git clone [Điền đúng đường dẫn repository của bạn]
-cd [ten-thu-muc-repository]
+git clone [git clone https://github.com/quynhhuong1900-png/1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT.git]
+cd [1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT]
 ```
 
 ## 5. Hướng dẫn chạy chương trình
