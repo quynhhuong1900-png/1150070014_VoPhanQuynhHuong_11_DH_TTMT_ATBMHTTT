@@ -58,7 +58,7 @@ Quy trình thực nghiệm gồm 5 bước:
 Tải repository về máy:
 
 ```bash
-git clone [https://github.com/quynhhuong1900-png/1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT.git](https://github.com/quynhhuong1900-png/1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT.git)
+git clone https://github.com/quynhhuong1900-png/1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT.git
 cd 1150070014_VoPhanQuynhHuong_11_DH_TTMT_ATBMHTTT
 ```
 
